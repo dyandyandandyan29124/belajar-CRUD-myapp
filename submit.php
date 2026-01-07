@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = "Nomor telepon harus berupa angka.";
     }
 
-    if (!empty($errors)) {
+    if (!empty($errors) > 0) {
         echo "<h3>Terjadi kesalahan:</h3>";
         echo "<ul>";
         foreach ($errors as $error) {
@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         echo "</ul>";
         echo "<a href='index.php'>Kembali ke form</a>";
     } else {
-        echo "<h2>Terima kasih, $name</h2>"; 
+        echo "<h2>Terima kasih $name</h2>"; 
         echo "<p>Email: $email</p>";
         echo "<p>Telepon: $telepon</p>";
         echo "<p>Pesan kamu: $message</p>";
